@@ -7,6 +7,6 @@ The TPM 2 preview branches provide TPM 2 support for libtpms. They are experimen
 
 ### To-do list
 
-- TPM2: store NVRAM in Big or Little Endian format
+- TPM2: store NVRAM in (canonical) Big or Little Endian format; preference on Big Endian due to QEMU
 - TPM2: to be able to migrate the state of the TPM, the equivalents of TPM 1.2 permanent, savestate, and volatile state need to be written and read by the TPM 2 code
 - TPM2: the libtpms API calls need to all be fully supported in the TPM 2 case
