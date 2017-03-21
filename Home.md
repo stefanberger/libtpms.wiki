@@ -2,11 +2,10 @@ Welcome to the libtpms wiki!
 
 ### Note about the TPM 2 preview branch(es)
 
-The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experimental in so far as backwards compatibility of the state the TPM 2 writes into its NVRAM file may not be maintained and thus the state written with one version of a preview branch may not be readable by another version. Also, an attempt to convert the code to write the NVRAM state in big endian format has currently been abandoned.
+The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experimental in so far as backwards compatibility of the state the TPM 2 writes into its NVRAM file may not be maintained and thus the state written with one version of a preview branch may not be readable by another version. Also while work is ongoing the layout of the written state may change within one branch.
 
 
-### To-do list
+### To-do list branch tpm2-preview.rev142
 
-- TPM2: store NVRAM in (canonical) Big or Little Endian format; preference on Big Endian due to QEMU
-- TPM2: to be able to migrate the state of the TPM, the equivalents of TPM 1.2 permanent, savestate, and volatile state need to be written and read by the TPM 2 code
-- TPM2: the libtpms API calls need to all be fully supported in the TPM 2 case
+- TPM2: check that all state is written properly
+- TPM2: clear all FIXMEs
