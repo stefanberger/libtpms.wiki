@@ -10,3 +10,28 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 - TPM2: clear all FIXMEs
 - TPM2: choose #defines for max. sizes of RSA keys etc.
 - TPM2: determine final size of NVRAM
+
+
+# Compile and install on Linux
+
+    ./bootstrap.sh
+    ./configure --with-openssl --prefix=/usr --with-tpm2
+    make -j4
+    make check
+    sudo make install
+
+# Compile and install on Cygwin
+
+    ./bootstrap.sh
+    ./configure --with-openssl --prefix=/usr --with-tpm2
+    make -j4
+    make check
+    make install
+
+# Compile and install on OpenBSD
+
+    ./bootstrap
+    CFLAGS="-O2" ./configure --with-openssl --prefix=/usr --with-tpm2
+    gmake -j 4
+    gmake check
+    sudo gmake install
