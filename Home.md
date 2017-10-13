@@ -20,6 +20,15 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
     make check
     sudo make install
 
+### Build a 32bit version on x86_64 Linux (for testing)
+
+    ./bootstrap.sh
+    CFLAGS="-m32" ./configure --with-openssl --prefix=/usr --with-tpm2 --libdir=/lib
+    make clean
+    make -j4
+    make check
+    sudo make install
+
 # Compile and install on Cygwin
 
     ./bootstrap.sh
