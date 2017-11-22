@@ -14,6 +14,8 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 # Compile and install on Linux
 
+    # Install dependencies
+    sudo dnf builddep dist/libtpms.spec
     ./bootstrap.sh
     ./configure --with-openssl --prefix=/usr --with-tpm2
     make -j4
