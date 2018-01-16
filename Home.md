@@ -8,8 +8,8 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 - TPM2: check that all state is written properly: create test cases for swtpm that have lots of state defined and make sure the state is accessible on big and little endian machines
 - TPM2: clear all FIXMEs
-- TPM2: choose #defines for max. sizes of RSA keys etc.
-- TPM2: determine final size of NVRAM
+- ~~TPM2: choose #defines for max. sizes of RSA keys etc.~~
+- ~~TPM2: determine final size of NVRAM: 64KB~~
 
 
 # Compile and install on Linux
