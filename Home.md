@@ -1,5 +1,7 @@
 Welcome to the libtpms wiki!
 
+Libtpms provides TPM emulation for TPM 1.2 and TPM 2 (currently in a preview branch) without tying it to a specific storage backend or an interface for receiving TPM commands. One user of libtpms is [swtpm](https://github.com/stefanberger/swtpm).
+
 ### Note about the TPM 2 preview branch(es)
 
 The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experimental in so far as backwards compatibility of the state the TPM 2 writes into its NVRAM file may not be maintained and thus the state written with one version of a preview branch may not be readable by another version. Also while work is ongoing the layout of the written state may change within one branch.
