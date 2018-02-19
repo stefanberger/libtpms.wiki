@@ -86,13 +86,13 @@
 [9]: Not used anywhere <br/>
 [10]: valid only during execution of a single command. ExecuteCommand() initializes it. <br/>
 [11]: Not used; only used if SIMULATION is #defined <br/>
-[12]: s_failFunction is not used; possible candidates for marshalling in v2
-[13]: we reset the cancel signal before execution of every command
-[14]: not needed
-[15]: Not supporting turning off NVRAM
-[16]: not used
-[17]: Physical Presence signal must be continuously asserted without interruption by migration
-[18]: only there to check whether the RNG isn't producing anything good
+[12]: s_failFunction is not used; possible candidates for marshalling in v2 <br/>
+[13]: we reset the cancel signal before execution of every command <br/>
+[14]: not needed <br/>
+[15]: Not supporting turning off NVRAM <br/>
+[16]: not used <br/>
+[17]: Physical Presence signal must be continuously asserted without interruption by migration <br/>
+[18]: only there to check whether the RNG isn't producing anything good <br/>
 
 ***
 
