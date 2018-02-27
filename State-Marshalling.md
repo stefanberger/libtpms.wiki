@@ -55,14 +55,14 @@
 | UINT32           | s_actionOutputBuffer[]       | no [10]      | Global.{h,c} |
 | BOOL             | g_inFailureMode              | v1           | Global.{h,c} |
 | BOOL             | g_forceFailureMode           | no [11]      | Global.{h,c} |
-| UINT32           | s_failFunction               | v2 [12]      | Global.{h,c} |
-| UINT32           | s_failLine                   | v2           | Global.{h,c} |
-| UINT32           | s_failCode                   | v2           | Global.{h,c} |
+| UINT32           | s_failFunction               | v1 [12]      | Global.{h,c} |
+| UINT32           | s_failLine                   | v1           | Global.{h,c} |
+| UINT32           | s_failCode                   | v1           | Global.{h,c} |
 | int              | s_isCanceled                 | no [13]      | PlatformData.{h,c} |
-| clock_t          | s_realTimePrevious           | v2           | PlatformData.{h,c} |
-| clock_t          | s_tpmTime                    | v2           | PlatformData.{h,c} |
-| BOOL             | s_timerReset                 | v2           | PlatformData.{h,c} |
-| BOOL             | s_timerStopped               | v2           | PlatformData.{h,c} |
+| clock_t          | s_realTimePrevious           | v1           | PlatformData.{h,c} |
+| clock_t          | s_tpmTime                    | v1           | PlatformData.{h,c} |
+| BOOL             | s_timerReset                 | v1           | PlatformData.{h,c} |
+| BOOL             | s_timerStopped               | v1           | PlatformData.{h,c} |
 | uint64_t         | s_initClock                  | no [8]       | PlatformData.h |
 | unsigned int     | s_adjustRate                 | v2           | PlatformData.h |
 | unsigned char    | s_locality                   | no [14]      | PlatformData.h |
@@ -100,91 +100,88 @@
 
 ## PERSISTENT_DATA (Global.h)
 
-| Type             | Field                        | v1 Offsets |
-|------------------|------------------------------|------------|
-| NvHeader         | nvHeader                     | 0          |
-| BOOL             | disableClear                 | 8          |
-| TPMI_ALG_HASH    | ownerAlg                     | 12         |
-| TPMI_ALG_HASH    | endorsementAlg               | 14         |
-| TPMI_ALG_HASH    | lockoutAlg                   | 16         |
-| TPM2B_DIGEST     | ownerPolicy                  | 18         |
-| TPM2B_DIGEST     | endorsementPolicy            | 68         |
-| TPM2B_DIGEST     | lockoutPolicy                | 118        |
-| TPM2B_AUTH       | ownerAuth                    | 168        |
-| TPM2B_AUTH       | endorsementAuth              | 218        |
-| TPM2B_AUTH       | lockoutAuth                  | 268        |
-| TPM2B_SEED       | EPSeed                       | 318        |
-| TPM2B_SEED       | SPSeed                       | 384        |
-| TPM2B_SEED       | PPSeed                       | 450        |
-| TPM2B_PROOF      | phProof                      | 516        |
-| TPM2B_PROOF      | shProof                      | 582        |
-| TPM2B_PROOF      | ehProof                      | 648        |
-| UINT32           | _pad1                        |            |
-| UINT64           | totalResetCount              | 720        |
-| UINT32           | resetCount                   | 728        |
-| PCR_POLICY       | pcrPolicies                  | 732        |
-| TPML_PCR_SELECTION | pcrAllocated               | 784        |
-| BYTE               | ppList                     | 808        |
-| UINT32             | failedTries                | 824        |
-| UINT32             | maxTries                   | 
-| UINT32             | recoveryTime               | 832        |
-| UINT32             | lockoutRecovery            | 836        |
-| BOOL               | lockoutAuthEnabled         | 840        |
-| TPM_SU             | orderlyState               | 844        |
-| BYTE               | auditCommands              | 846        |
-| TPMI_ALG_HASH      | auditHashAlg               | 860        |
-| UINT64             | auditCounter               | 864        |
-| UINT32             | algorithmSet               | 872        |
-| UINT32             | firmwareV1                 | 876        |
-| UINT32             | firmwareV2                 | 880        |
-| CLOCK_NONCE        | timeEpoch                  | 884        |
-|                    |                            | 888        |
+| Type             | Field                        |
+|------------------|------------------------------|
+| NvHeader         | nvHeader                     |
+| BOOL             | disableClear                 |
+| TPMI_ALG_HASH    | ownerAlg                     |
+| TPMI_ALG_HASH    | endorsementAlg               |
+| TPMI_ALG_HASH    | lockoutAlg                   |
+| TPM2B_DIGEST     | ownerPolicy                  |
+| TPM2B_DIGEST     | endorsementPolicy            |
+| TPM2B_DIGEST     | lockoutPolicy                |
+| TPM2B_AUTH       | ownerAuth                    |
+| TPM2B_AUTH       | endorsementAuth              |
+| TPM2B_AUTH       | lockoutAuth                  |
+| TPM2B_SEED       | EPSeed                       |
+| TPM2B_SEED       | SPSeed                       |
+| TPM2B_SEED       | PPSeed                       |
+| TPM2B_PROOF      | phProof                      |
+| TPM2B_PROOF      | shProof                      |
+| TPM2B_PROOF      | ehProof                      |
+| UINT32           | _pad1                        |
+| UINT64           | totalResetCount              |
+| UINT32           | resetCount                   |
+| PCR_POLICY       | pcrPolicies                  |
+| TPML_PCR_SELECTION | pcrAllocated               |
+| BYTE               | ppList                     |
+| UINT32             | failedTries                |
+| UINT32             | maxTries                   |
+| UINT32             | recoveryTime               |
+| UINT32             | lockoutRecovery            |
+| BOOL               | lockoutAuthEnabled         |
+| TPM_SU             | orderlyState               |
+| BYTE               | auditCommands              |
+| TPMI_ALG_HASH      | auditHashAlg               |
+| UINT64             | auditCounter               |
+| UINT32             | algorithmSet               |
+| UINT32             | firmwareV1                 |
+| UINT32             | firmwareV2                 |
+| CLOCK_NONCE        | timeEpoch                  |
 
 ## ORDERLY_DATA
 
-| Type             | Field               | v1 Offsets |
-|------------------|---------------------|------------|
-| NvHeader         | nvHeader            | 0          |
-| UINT64           | clock               | 8          |
-| TPMI_YES_NO      | clockSafe           | 16         |
+| Type             | Field               |
+|------------------|---------------------|
+| NvHeader         | nvHeader            |
+| UINT64           | clock               |
+| TPMI_YES_NO      | clockSafe           |
 | UINT32           | _pad1               |
-| DRBG_STATE       | drbgState           | 24         |
-| UINT64           | selfHealTimer       | 104        |
-| UINT64           | lockoutTimer        | 112        |
-| UINT64           | time                | 120        |
-|                  |                     | 128        |
+| DRBG_STATE       | drbgState           |
+| UINT64           | selfHealTimer       |
+| UINT64           | lockoutTimer        |
+| UINT64           | time                |
+|                  |                     |
 
 ## STATE_CLEAR_DATA
 
-| Type             | Field             | v1 Offsets   |
-|------------------|-------------------|--------------|
-| NvHeader         | nvHeader          | 0            |
-| BOOL             | shEnable          | 8            |
-| BOOL             | ehEnable          | 12           |
-| BOOL             | phEnableNV        | 16           |
-| TPMI_ALG_HASH    | platformAlg       | 20           |
-| TPM2B_DIGEST     | platformPolicy    | 22           |
-| TPM2B_AUTH       | platformAuth      | 72           |
-| PCR_SAVE         | pcrSave           | 124          |
-| PCR_AUTHVALUE    | pcrAuthValues     | 1728         |
-|                  |                   | 1780         |
+| Type             | Field             |
+|------------------|-------------------|
+| NvHeader         | nvHeader          |
+| BOOL             | shEnable          |
+| BOOL             | ehEnable          |
+| BOOL             | phEnableNV        |
+| TPMI_ALG_HASH    | platformAlg       |
+| TPM2B_DIGEST     | platformPolicy    |
+| TPM2B_AUTH       | platformAuth      |
+| PCR_SAVE         | pcrSave           |
+| PCR_AUTHVALUE    | pcrAuthValues     |
 
 ## STATE_RESET_DATA
 
-| Type             | Field                        | v1 Offsets |
-|------------------|------------------------------|------------|
-| NvHeader         | nvHeader                     | 0          |
-| TPM2B_PROOF      | nullProof                    | 8          |
-| TPM2B_SEED       | nullSeed                     | 74         |
-| UINT32           | clearCount                   | 140        |
-| UINT64           | objectContextID              | 144        |
-| BYTE             | contextArray[]               | 152        |
-| CONTEXT_COUNTER  | contextCounter               | 216        |
-| TPM2B_DIGEST     | commandAuditDigest           | 224        |
-| UINT32           | restartCount                 | 276        |
-| UINT32           | pcrCounter                   | 280        |
-| UINT32           | _pad2                        | 284        |
-| UINT64           | commitCounter                | 288        |
-| TPM2B_NONCE      | commitNonce                  | 296        |
-| BYTE             | commitArray[16]              | 346        |
-|                  |                              | 368        |
+| Type             | Field                        |
+|------------------|------------------------------|
+| NvHeader         | nvHeader                     |
+| TPM2B_PROOF      | nullProof                    |
+| TPM2B_SEED       | nullSeed                     |
+| UINT32           | clearCount                   |
+| UINT64           | objectContextID              |
+| BYTE             | contextArray[]               |
+| CONTEXT_COUNTER  | contextCounter               |
+| TPM2B_DIGEST     | commandAuditDigest           |
+| UINT32           | restartCount                 |
+| UINT32           | pcrCounter                   |
+| UINT32           | _pad2                        |
+| UINT64           | commitCounter                |
+| TPM2B_NONCE      | commitNonce                  |
+| BYTE             | commitArray[16]              |
