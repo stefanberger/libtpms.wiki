@@ -64,16 +64,16 @@
 | BOOL             | s_timerReset                 | v1           | PlatformData.{h,c} |
 | BOOL             | s_timerStopped               | v1           | PlatformData.{h,c} |
 | uint64_t         | s_initClock                  | no [8]       | PlatformData.h |
-| unsigned int     | s_adjustRate                 | v2           | PlatformData.h |
-| unsigned char    | s_locality                   | no [14]      | PlatformData.h |
-| FILE             | *s_NVFile                    | no [14]      | PlatformData.h |
-| BOOL             | s_NvIsAvailable              | no [15]      | PlatformData.h |
-| BOOL             | s_NV_unrecoverable           | no [16]      | PlatformData.h |
-| BOOL             | s_NV_recoverable             | no [16]      | PlatformData.h |
-| BOOL             | s_physicalPresence           | no [17]      | PlatformData.h |
-| BOOL             | s_powerLost                  | no           | PlatformData.h |
-| uint32_t         | lastEntropy                  | no [18]      | PlatformData.h |
-| int              | firstValue                   | no [18]      | PlatformData.h |
+| unsigned int     | s_adjustRate                 | v2           | PlatformData.{h,c} |
+| unsigned char    | s_locality                   | no [14]      | PlatformData.{h,c} |
+| FILE             | *s_NVFile                    | no [14]      | PlatformData.{h,c} |
+| BOOL             | s_NvIsAvailable              | no [15]      | PlatformData.{h,c} |
+| BOOL             | s_NV_unrecoverable           | no [16]      | PlatformData.{h,c} |
+| BOOL             | s_NV_recoverable             | no [16]      | PlatformData.{h,c} |
+| BOOL             | s_physicalPresence           | no [17]      | PlatformData.{h,c} |
+| BOOL             | s_powerLost                  | no           | PlatformData.{h,c} |
+| uint32_t         | lastEntropy                  | no [18]      | PlatformData.{h,c} |
+| int              | firstValue                   | no [18]      | PlatformData.{h,c} |
 
 \[1\]: Dependent on configuration; we allow _some_ changes to reconfiguration, so may not use this one for testing<br/>
 \[2\]: Copy of g_implementedAlgorithms<br/>
