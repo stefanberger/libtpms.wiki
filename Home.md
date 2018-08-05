@@ -18,7 +18,7 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
     # Install dependencies
     sudo dnf builddep dist/libtpms.spec
-    ./bootstrap.sh
+    ./autogen.sh
     ./configure --with-openssl --prefix=/usr --with-tpm2
     make -j4
     make check
@@ -26,7 +26,7 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 ### Build a 32bit version on x86_64 Linux (for testing)
 
-    ./bootstrap.sh
+    ./autogen.sh
     CFLAGS="-m32" ./configure --with-openssl --prefix=/usr --with-tpm2 --libdir=/lib
     make clean
     make -j4
@@ -35,7 +35,7 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 # Compile and install on Cygwin
 
-    ./bootstrap.sh
+    ./autogen.sh
     ./configure --with-openssl --prefix=/usr --with-tpm2
     make -j4
     make check
@@ -43,7 +43,7 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 # Compile and install on OpenBSD
 
-    ./bootstrap
+    ./autogen.sh
     CFLAGS="-O2" ./configure --with-openssl --prefix=/usr --with-tpm2
     gmake -j 4
     gmake check
