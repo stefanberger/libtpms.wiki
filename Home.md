@@ -48,3 +48,10 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
     gmake -j 4
     gmake check
     sudo gmake install
+
+# Compile and install on OS/X
+
+    LDFLAGS="-L/usr/local/opt/openssl/lib" CFLAGS="-I/usr/local/opt/openssl/include" CC=gcc ./autogen.sh --with-openssl --prefix=/Users/adminuser/ --with-tpm2
+    make -j4
+    make check
+    make install
