@@ -1,6 +1,6 @@
 Welcome to the libtpms wiki!
 
-Libtpms provides TPM emulation for TPM 1.2 and TPM 2 (currently in a preview branch) without tying it to a specific storage backend or an interface for receiving TPM commands. One user of libtpms is [swtpm](https://github.com/stefanberger/swtpm).
+Libtpms provides TPM emulation for TPM 1.2 and TPM 2.0 without tying it to a specific storage backend or an interface for receiving TPM commands. One user of libtpms is [swtpm](https://github.com/stefanberger/swtpm).
 
 ### Note about the TPM 2 preview branch(es)
 
