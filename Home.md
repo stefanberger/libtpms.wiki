@@ -1,4 +1,4 @@
-Welcome to the libtpms wiki!
+Welcome to the libtpms wiki! [![Build Status](https://travis-ci.org/stefanberger/libtpms.png?branch=master)](https://travis-ci.org/stefanberger/libtpms)
 
 Libtpms provides TPM emulation for TPM 1.2 and TPM 2.0 without tying it to a specific storage backend or an interface for receiving TPM commands. One user of libtpms is [swtpm](https://github.com/stefanberger/swtpm).
 
