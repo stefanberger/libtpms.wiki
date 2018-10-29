@@ -54,7 +54,7 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
     LDFLAGS="-L/usr/local/opt/openssl/lib" CFLAGS="-I/usr/local/opt/openssl/include" CC=gcc ./autogen.sh --with-openssl --prefix=/Users/adminuser/ --with-tpm2
     make -j4
     make check
-    make install
+    sudo make install
 
 # Build a package on Ubuntu
 
@@ -64,4 +64,4 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
     dpkg-buildpackage -us -uc -j4
     # Install the library and development packages
     cd ..
-    dpkg -i libtpms_0.x.y-z..._amd64.deb libtpm-dev_0.x.y-z..._amd64.deb
+    sudo dpkg -i libtpms_0.x.y-z..._amd64.deb libtpm-dev_0.x.y-z..._amd64.deb
