@@ -58,8 +58,8 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 # Build a package on Ubuntu
 
-    sudo apt-get -y install automake autoconf libtool gcc build-essential libssl-dev
-    ./autogen.sh
+    sudo apt-get -y install automake autoconf libtool gcc build-essential libssl-dev dh-exec pkg-config
+    ./autogen.sh --with-openssl
     make dist
     dpkg-buildpackage -us -uc -j4
     # Install the library and development packages
