@@ -58,6 +58,7 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 # Build a package on Ubuntu
 
+    sudo apt-get -y install automake autoconf libtool gcc build-essential
     ./autogen.sh
     make dist
     dpkg-builddeb -us -uc -j4
