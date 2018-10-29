@@ -61,7 +61,7 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
     sudo apt-get -y install automake autoconf libtool gcc build-essential
     ./autogen.sh
     make dist
-    dpkg-builddeb -us -uc -j4
+    dpkg-buildpackage -us -uc -j4
     # Install the library and development packages
     cd ..
     dpkg -i libtpms_0.x.y-z..._amd64.deb libtpm-dev_0.x.y-z..._amd64.deb
