@@ -64,4 +64,4 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
     dpkg-buildpackage -us -uc -j4
     # Install the library and development packages
     cd ..
-    sudo dpkg -i libtpms_0.x.y-z..._amd64.deb libtpm-dev_0.x.y-z..._amd64.deb
+    sudo dpkg -i libtpms_0.x.y-z..._amd64.deb libtpms-dev_0.x.y-z..._amd64.deb
