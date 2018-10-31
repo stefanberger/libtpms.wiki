@@ -18,16 +18,14 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
     # Install dependencies
     sudo dnf builddep dist/libtpms.spec
-    ./autogen.sh
-    ./configure --with-openssl --prefix=/usr --with-tpm2
+    ./autogen.sh --with-openssl --prefix=/usr --with-tpm2
     make -j4
     make check
     sudo make install
 
 ### Build a 32bit version on x86_64 Linux (for testing)
 
-    ./autogen.sh
-    CFLAGS="-m32" ./configure --with-openssl --prefix=/usr --with-tpm2 --libdir=/lib
+    CFLAGS="-m32" ./autogen.sh --with-openssl --prefix=/usr --with-tpm2 --libdir=/lib
     make clean
     make -j4
     make check
@@ -35,16 +33,14 @@ The TPM 2 preview branch(es) provide TPM 2 support for libtpms. They are experim
 
 # Compile and install on Cygwin
 
-    ./autogen.sh
-    ./configure --with-openssl --prefix=/usr --with-tpm2
+    ./autogen.sh --with-openssl --prefix=/usr --with-tpm2
     make -j4
     make check
     make install
 
 # Compile and install on OpenBSD
 
-    ./autogen.sh
-    CFLAGS="-O2" ./configure --with-openssl --prefix=/usr --with-tpm2
+    ./autogen.sh --with-openssl --prefix=/usr --with-tpm2
     gmake -j 4
     gmake check
     sudo gmake install
