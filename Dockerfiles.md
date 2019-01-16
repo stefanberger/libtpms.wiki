@@ -18,6 +18,7 @@ RUN mk-build-deps \
     --build-dep \
     '--tool=apt-get --no-install-recommends -y' \
     debian/control
+RUN NOCONFIGURE=1 ./autogen.sh
 RUN dpkg-buildpackage -b -us -uc -j4
 ENTRYPOINT tar --create --to-stdout /build/*.deb
 ```
