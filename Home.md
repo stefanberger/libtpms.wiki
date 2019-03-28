@@ -2,6 +2,7 @@ Welcome to the libtpms wiki!
 
 [![Build Status](https://travis-ci.org/stefanberger/libtpms.png?branch=master)](https://travis-ci.org/stefanberger/libtpms)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/1030/badge.svg?flat=1)](https://scan.coverity.com/projects/libtpms?tab=overview)
+[![Coverage Status](https://coveralls.io/repos/github/stefanberger/libtpms/badge.svg)](https://coveralls.io/github/stefanberger/libtpms)
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/2293/badge)](https://bestpractices.coreinfrastructure.org/projects/2293)
 
 Libtpms provides TPM emulation for TPM 1.2 and TPM 2.0 without tying it to a specific storage backend or an interface for receiving TPM commands. One user of libtpms is [swtpm](https://github.com/stefanberger/swtpm).
