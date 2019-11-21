@@ -2,6 +2,8 @@ This page has Dockerfiles for building libtpms in a Docker container. Please ada
 
 ### Ubuntu 18.04 (from [Rui Lopes](https://github.com/rgl)):
 
+Cut and paste the below into a file called `Dockerfile.ubuntu-18.04` in the libtpms directory and follow the instructions in the file.
+
 ```dockerfile
 # usage:
 # docker build -t build-libtpms-ubuntu-18.04 -f Dockerfile.ubuntu-18.04 .
