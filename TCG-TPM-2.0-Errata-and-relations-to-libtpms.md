@@ -1,0 +1,52 @@
+This page gives insight into TCG's TPM 2.0 code related errata and the relation on the libtpms code
+
+### Document: ERRATA; Errate Version 1.9, August 23, 2019; For TCG Trusted Platform Module Library; Family "2.0", Level 00, Revision 1.38, Sept 29, 2016
+
+* 2.1.4 Incorrect KDF Seed
+  * branch stable-0.6.0 (initial TPM 2 code) contains fix
+* 2.1.5 Incorrect Label and Context Storage
+  * branch stable-0.6.0 (initial TPM 2 code) contains fix
+* 2.1.6 Incorrect Label and Context Size
+  * branch stable-0.6.0 (initial TPM 2 code) contains fix
+* 2.1.7 Incorrect Byte Order
+  * branch stable-0.6.0 (initial TPM 2 code) contains fix (improved version of it)
+* 2.1.9.1 KDF Counter Initialization, 2.1.9.2 KDF Length Parameter, 2.1.9.3 ECC Key Generation Method, 2.1.9.4 Check for Leading Zeros
+  * branch stable-0.6.0 (initial TPM 2 code) contains fixes for
+    * CryptRand.h
+    * Implementation.h
+    * TPM2_CreateLoaded()
+    * BnGetRandomBits()
+    * CryptGenerateKeyDes()
+    * BnEccGetPrivate()
+    * BnEccGenerateKeyPair()
+    * CryptEccGenerateKey() -- we do not enable set FIPS_COMPLIANT #define
+    * BnSignEcdsa()
+    * CryptKDFa()
+    * DRBG_InstantiateSeededKdf()
+    * DRBG_Generate()
+    * CryptRandMinMax() -- we do not have this function since it is not used
+    * CryptGenerateKeyedHash()
+    * CryptGenerateKeySymmetric()
+    * CryptCreateObject()
+* 2.2: Attribute Check for KEYEDHASH Object: branch stable-0.6.0 (initial TPM 2 code) has fix in CreateChecks() via fall-through
+* 2.3: Attribute Check in TPM2_CreatePrimary(): branch stable-0.6.0 (initial TPM 2 code) has fix in CreateChecks()
+* 2.4: TPM2_ECC_Parameters: comment only
+* 2.5: TPM2_DictionaryAttackParameters - failedTries: failedTries remains untouched
+* 2.6: Self-healing: following reference implementation
+* 2.7: TDES Key Parity Calculation: Text only changes
+* 2.8: Mode validation in TPM2_EncryptDecrypt, and TPM2_EncryptDecrypt2: branch stable-0.6.0 (initial TPM 2 code) seems to do it correctly
+* 2.9: TPM2_Import -- encryptedDuplication Check: not clear
+* 2.10: TPMS_TIME_INFO.time: comment only
+* 2.11: Separation Indicator 0x00 in KDFa: comment only
+* 2.12: TPM2_EvictControl:
+* 2.13: TPM2B_TIMEOUT: branch stable-0.6.0 (initial TPM 2 code) has correct size
+* 2.14: TPM2_NV_ChangeAuth: comment only
+* 2.15: TBD
+* 2.16: TPM2_NV_DefineSpcace - NV Pin Pass/Fail: branch stable-0.6.0 (initial TPM 2 code) is correct
+* 2.17: OaepDecode(): branch stable-0.6.0 (initial TPM 2 code) is correct
+* 2.18: seedValueSize: 
+* 2.19: TPMI_DH_SAVED, TPMS_CONTEXT: branch stable-0.6.0 (initial TPM 2 code) uses MAX_LOADED_OBJECT with value 3
+* 2.20: Preservation of TPM vendor EKs: comment only changes
+* 2.21: Encryption of salt: comment only changes
+* 2.22: TPM_PT_NV_COUNTERS_MAX: Comment only changes
+* 2.23: TBD
