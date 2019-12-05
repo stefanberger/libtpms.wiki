@@ -38,15 +38,21 @@ This page gives insight into TCG's TPM 2.0 code related errata and the relation 
 * 2.9: TPM2_Import -- encryptedDuplication Check: not clear
 * 2.10: TPMS_TIME_INFO.time: comment only
 * 2.11: Separation Indicator 0x00 in KDFa: comment only
-* 2.12: TPM2_EvictControl:
+* 2.12: TPM2_EvictControl: not clear
 * 2.13: TPM2B_TIMEOUT: branch stable-0.6.0 (initial TPM 2 code) has correct size
 * 2.14: TPM2_NV_ChangeAuth: comment only
-* 2.15: TBD
+* 2.15: Primary Seed and Proof Size: branch stable-0.6.0 (initial TPM 2 code) defines USE_SPEC_COMPLIANT_PROOFS, which has PRIMARY_SEED_SIZE and PROOF_SIZE both set to 64 (512 bits)
 * 2.16: TPM2_NV_DefineSpcace - NV Pin Pass/Fail: branch stable-0.6.0 (initial TPM 2 code) is correct
 * 2.17: OaepDecode(): branch stable-0.6.0 (initial TPM 2 code) is correct
-* 2.18: seedValueSize: 
+* 2.18: seedValueSize: branch stable-0.6.0 (initial TPM 2 code) seems correct
 * 2.19: TPMI_DH_SAVED, TPMS_CONTEXT: branch stable-0.6.0 (initial TPM 2 code) uses MAX_LOADED_OBJECT with value 3
 * 2.20: Preservation of TPM vendor EKs: comment only changes
 * 2.21: Encryption of salt: comment only changes
 * 2.22: TPM_PT_NV_COUNTERS_MAX: Comment only changes
-* 2.23: TBD
+* 2.23: ECC Binding Check - AdjustNumberB(): branch stable-0.6.0 (initial TPM 2 code) is correct
+* 2.24: TPM_SPEC Date Constants: branch stable-0.6.0 (initial TPM 2 code) is correct
+* 2.25: Commit Random Value – hash algorithm: comment changes only
+* 2.26: TPM2_Certify – qualifiedName: branch stable-0.6.0 (initial TPM 2 code) is correct
+* 2.27: TPM2_PCR_Allocate: branch stable-0.6.0 (initial TPM 2 code) is correct
+* 2.28: TPM_PT_PS_REVISION: comment changes only
+* 2.29: Label in TPM2_RSA_Encrypt/Decrypt and TPM2_CreateLoaded: TBD
