@@ -55,4 +55,9 @@ This page gives insight into TCG's TPM 2.0 code related errata and the relation 
 * 2.26: TPM2_Certify – qualifiedName: branch stable-0.6.0 (initial TPM 2 code) is correct
 * 2.27: TPM2_PCR_Allocate: branch stable-0.6.0 (initial TPM 2 code) is correct
 * 2.28: TPM_PT_PS_REVISION: comment changes only
-* 2.29: Label in TPM2_RSA_Encrypt/Decrypt and TPM2_CreateLoaded: TBD
+* 2.29: Label in TPM2_RSA_Encrypt/Decrypt and TPM2_CreateLoaded: 
+* 2.30: TPM2_LoadExternal – ECC Point Padding: comment changes only
+* 2.31: Max Size Check of Data Object: branch stable-0.6.0 (initial TPM 2 code) seems to do the correct check
+* 2.32: pcrUpdateCounter: comment changes only
+* 2.33: Preservation of Orderly NV Index data: comment changes only
+* 2.34: NV PIN Indices: Likely patch 'tpm2: Fix a bug in CheckAuthSession' needs to be back-ported to stable-0.6.0 and stable-0.7.0
