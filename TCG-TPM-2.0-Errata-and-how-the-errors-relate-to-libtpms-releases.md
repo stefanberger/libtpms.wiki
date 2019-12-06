@@ -1,4 +1,4 @@
-This page gives insight into TCG's TPM 2.0 code related errata and the relation on the libtpms code
+This page gives insight into TCG's TPM 2.0 errata and the bugs relate to the libtpms code
 
 ### Document: ERRATA; Errate Version 1.9, August 23, 2019; For TCG Trusted Platform Module Library; Family "2.0", Level 00, Revision 1.38, Sept 29, 2016
 
