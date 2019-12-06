@@ -61,3 +61,9 @@ This page gives insight into TCG's TPM 2.0 code related errata and the relation 
 * 2.32: pcrUpdateCounter: comment changes only
 * 2.33: Preservation of Orderly NV Index data: comment changes only
 * 2.34: NV PIN Indices: Likely patch 'tpm2: Fix a bug in CheckAuthSession' needs to be back-ported to stable-0.6.0 and stable-0.7.0
+* 2.35.2: TPM2_StartAuthSession – key scheme: 
+* 2.35.3: Lockout Mode: text changes only
+* 2.35.4: NV Locked: text changes only
+* 2.35.5: BnPointMul: text changes only
+* 2.35.6: TPM2_SequenceComplete: text changes only
+* 2.35.7: TPM2_PolicyTemplate: branch stable-0.6.0 (initial TPM 2 code) seems correct
