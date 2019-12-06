@@ -1,6 +1,6 @@
 This page gives insight into TCG's TPM 2.0 errata and the bugs relate to the libtpms code
 
-### Document: ERRATA; Errate Version 1.9, August 23, 2019; For TCG Trusted Platform Module Library; Family "2.0", Level 00, Revision 1.38, Sept 29, 2016
+### Document: ERRATA; Errata Version 1.9, August 23, 2019; For TCG Trusted Platform Module Library; Family "2.0", Level 00, Revision 1.38, Sept 29, 2016
 
 * 2.1.4 Incorrect KDF Seed
   * branch stable-0.6.0 (initial TPM 2 code) contains fix
