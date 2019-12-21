@@ -60,7 +60,7 @@ This page gives insight into TCG's TPM 2.0 errata and the bugs relate to the lib
 * 2.31: Max Size Check of Data Object: branch stable-0.6.0 (initial TPM 2 code) seems to do the correct check
 * 2.32: pcrUpdateCounter: comment changes only
 * 2.33: Preservation of Orderly NV Index data: comment changes only
-* 2.34: NV PIN Indices: Likely patch 'tpm2: Fix a bug in CheckAuthSession' needs to be back-ported to stable-0.6.0 and stable-0.7.0
+* 2.34: NV PIN Indices: Patch ['tpm2: Fix a bug in CheckAuthSession'](https://github.com/stefanberger/libtpms/commit/e58cbdd4fdfd9a97e11aaa4f497b5972f7f6c1ee) has been backported to stable-0.6.0 and stable-0.7.0
 * 2.35.2: TPM2_StartAuthSession – key scheme: Following reference code
 * 2.35.3: Lockout Mode: text changes only
 * 2.35.4: NV Locked: text changes only
