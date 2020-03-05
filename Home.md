@@ -60,3 +60,12 @@ Every patch must have a `Signed-off-by`.
     # Install the library and development packages
     cd ..
     sudo dpkg -i libtpms_0.x.y-z..._amd64.deb libtpms-dev_0.x.y-z..._amd64.deb
+
+# Build a package on Debian
+
+    sudo apt-get -y install automake autoconf libtool gcc build-essential libssl-dev dh-exec pkg-config gawk
+    ./autogen.sh --with-openssl
+    sudo make dist
+    mv debian/source debian/source.old
+    cd ..
+    sudo dpkg -i libtpms0_0*_amd64.deb libtpms-dev_0*_amd64.deb
