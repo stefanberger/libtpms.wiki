@@ -67,5 +67,6 @@ Every patch must have a `Signed-off-by`.
     ./autogen.sh --with-openssl
     sudo make dist
     mv debian/source debian/source.old
+    dpkg-buildpackage -us -uc -j4
     cd ..
     sudo dpkg -i libtpms0_0*_amd64.deb libtpms-dev_0*_amd64.deb
