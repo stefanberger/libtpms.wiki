@@ -6,6 +6,8 @@ The TPM 2 derives keys from seeds. If the key generation algorithm changes (due 
 
 The changes to libtpms's TPM 2 code provide backwards compatibility for RSA key derivation when upgrading from an older version of the code to a newer one (downgrades are not possible!) while keeping the functionality associated with the keys and being able to get better keys as well.
 
+So the following is true for TPM 2: Each key hierarchy completely changes when its seed changed. Once a seed is changed, new primary keys will be created and all other derived and deriving keys in this hierarchy will also be different than before the seed was reset. TPM2_ChangeEPS() [never to be exposed since it would invalidate EK certs] changes EPSeed and ehPRoof. TPM2_ChangePPS() changes PPSeed and phProof. TPM2_Clear() changes SPSeed and shProof and ehProof. A reset of the TPM2 changes nullSeed and nullProof [HierachyStartup()].
+
 ### Affected RSA keys:
 * NULL hierarchy; due to nullSeed; regenerated upon every reset of the TPM 2
 * KDF-derived RSA keys in 3 normal hierarchies
