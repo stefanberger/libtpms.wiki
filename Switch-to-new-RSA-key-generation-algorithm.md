@@ -30,4 +30,4 @@ So the following is true for TPM 2: Each key hierarchy completely changes when i
 * src/tpm2/ObjectCommands.c: TPM2_Load(), TPM2_LoadExternal(), and TPM2_CreateLoaded() call ObjectSetLoadedAttributes() with SEED_COMPAT_LEVEL which then stores it in an OBJECT
 * src/tpm2/Hierarchy.c: seed compatibility level associated with NULL, EP, SP, and PP Seeds
 * src/tpm2/HierarchyCommands.c: TPM2_CreatePrimary() calls ObjectSetLoadedAttributes() with SEED_COMPAT_LEVEL
-* src/tpm2/NVMarshal.c/Unmarshal.c: Object writes and reads seedCompatLevel
+* src/tpm2/NVMarshal.c: Object writes and reads seedCompatLevel
