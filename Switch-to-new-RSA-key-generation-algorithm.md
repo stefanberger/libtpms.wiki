@@ -21,6 +21,11 @@ So the following is true for TPM 2: Each key hierarchy completely changes when i
 * AES
 * TDES
 
+### APIs to create keys
+* TPM2_Create(): only random RSA keys are created; when a key is loaded using TPM2_Load() it gets the seedCompatLevel of the parent object, which must be the seedCompatLevel at the time of the TPM2_Create() call
+* TPM2_CreateLoaded(): if the parent key is a derivation key then RSA keys cannot be derived from it; if there is no parent key then a primary object is created derived from a seed of its hierarchy, otherwise it's a purely random key (rand = NULL)
+* TPM2_CreatePrimary(): primary RSA keys are derived from the seed of their hierarchy
+
 ### Files of interest:
 * src/tpm2/BackwardsCompatibility.h: SEED_COMPAT_LEVEL definition
 * src/tpm2/crypto/openssl/CryptPrime.c: old and new key generation code
