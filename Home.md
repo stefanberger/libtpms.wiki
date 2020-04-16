@@ -13,6 +13,8 @@ One of the challenges of the TPM 2 support is the support of the state file and 
 
 Bug fixes are always welcome but talk to me before trying to contribute something major. This library is limited in scope in so far as it will only provide TPM 1.2 and TPM 2.0 functionality and therefore will primarily follow the developments of the TPM 2.0 code these days.
 
+If you found a bug and you don't want to open an issue on github, please drop me an email (stefanb at linux.ibm.com)
+
 Every patch must have a `Signed-off-by`.
 
 # Compile and install on Linux
