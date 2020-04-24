@@ -9,7 +9,7 @@ Libtpms provides TPM emulation for TPM 1.2 and TPM 2.0 without tying it to a spe
 
 One of the challenges of the TPM 2 support is the support of the state file and its format. The TPM 2 state file must be readable by libtpms of the same or a more recent version. In other words, the state must be usable after upgrades of the TPM 2 code. Since this is a non-trivial thing, libtpms will only support those TPM 2 configurations, which ultimately are reflected in the state libtpms writes out, maintained as part of this project. Backporting of patches that influence the state format (enablement of algorithms, enablement of commands) is therefore also not supported. This is also implies that
 you should not use libtpms's TPM 2 support and have it create the NVChip file from the original TPM 2 code. The NVChip
-file's format may change and compatibility of that state file will not be looked at at all.
+file's format may change and compatibility of that state file will not be looked at at all (see the TPMLIB_RegisterCallbacks man page).
 
 ## Contributing
 
