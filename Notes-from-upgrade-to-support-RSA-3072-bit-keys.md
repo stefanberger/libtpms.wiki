@@ -1,6 +1,6 @@
-The TPM 2 implementation of libtpms only supported RSA 1024 and 2048 bit keys. Through a code update the TPM 2 implementation now supports RSA 3072 bit keys as well.
+The TPM 2 implementation of libtpms only supported RSA 1024 and 2048 bit keys. Since libtpms 0.8.0, the TPM 2 implementation now supports RSA 3072 bit keys as well.
 
-Due to the support for RSA 3072 bit keys, the size of the OBJECT type (Global.h) increased from previously (RSA 2048) 1896 bytes to 2600 bytes, thus an increase of 704 bytes. Since it is possible to fill up the USER NVRAM of the libtpms TPM 2 with 65 persistent keys, the size of the NVRAM had to be increased by 65 * 704 = 45760 bytes exactly so that old (worst-case) state can still be loaded into the NVRAM.
+Due to the support for RSA 3072 bit keys, the size of the OBJECT type (Global.h) increased from previously (RSA 2048) 1896 bytes to 2600 bytes, thus an increase of 704 bytes. Since it is possible to fill up the USER NVRAM of the libtpms's TPM 2 with 65 persistent keys, the size of the NVRAM had to be increased by 65 * 704 = 45760 bytes exactly so that old (worst-case) state can still be loaded into the NVRAM after the increase of the OBJECTs size.
 
 Other NVRAM areas (than NV_USER_DYNAMIC) are not affected:
 - NV_PERSISTENT_DATA: holds unaffected PERSISTENT_DATA data structure
