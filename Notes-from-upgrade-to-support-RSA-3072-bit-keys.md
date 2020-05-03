@@ -11,7 +11,7 @@ Other NVRAM areas (than NV_USER_DYNAMIC) are not affected:
 
 ### libtpms upgrades during VM suspend / resume
 
-The following sequence of operations was tested to check taht a contextsave/contextload operation across VM suspend -> libtpms upgrade from 0.6.0 to 0.8.0 -> VM resume still works:
+The following sequence of operations was tested to check that a contextsave/contextload operation across VM suspend -> libtpms upgrade from 0.6.0 to 0.8.0 -> VM resume still works:
 ```
 tsscreateprimary -si -hi o
 tsscontextsave -ha 80000000 -of primkeyctx.bin
