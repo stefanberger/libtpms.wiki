@@ -8,3 +8,23 @@ Other NVRAM areas (than NV_USER_DYNAMIC) are not affected:
 - NV_STATE_CLEAR_DATA: holds unaffected STATE_CLEAR_DATA data structure
 - NV_ORDERLY_DATA: holds unaffected ORDERLY_DATA data structure
 - NV_INDEX_RAM_DATA: 512 byte space; contains NV_RAM_HEADER structures consisting of { UINT32 size, TPM_HANDLE handle, TPMA_NV attributes}, each followed by an array of bytes; size = 0 indicates last entry.
+
+### libtpms upgrades during VM suspend / resume
+
+The following sequence of operations was tested to check taht a contextsave/contextload operation across VM suspend -> libtpms upgrade from 0.6.0 to 0.8.0 -> VM resume still works:
+```
+tsscreateprimary -si -hi o
+tsscontextsave -ha 80000000 -of primkeyctx.bin
+echo "Hello" > input
+tsssign -hk 80000000 -if input -os sig.bin
+tssverifysignature -hk 80000000 -is sig.bin -if input
+tssflushcontext -ha 80000000
+< VM suspend >
+< libtpms upgrade >
+< VM restore >
+tsscontextload -if primkeyctx.bin
+tssverifysignature -hk 80000000 -is sig.bin -if input
+tsscreateprimary -si -hi o -rsa 3072   # check that libtpms does support 3072 bit keys now
+```
+
+This proves that an older context that only held an RSA 2048 bit key can still be used after upgrade of libtpms that now supports RSA 3072 and where the OBJECT is now bigger.
