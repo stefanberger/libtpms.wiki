@@ -6,3 +6,12 @@
 | HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.8.0(dev)      | TPM Auxiliary Test: VerifySpecVersion<br>EKCertificate Tests: VerifyEkCertisKnownAuthority <br>Supplemental Tests: VerifyInterruptPresentAndUsed<br>Verify Existence And Device Requirements: VerifyTpm20Exists<br>TPM Based Virtual Smart Card Interface: NegativeTests|
 
 Tested by: Marek Kedzierski
+
+Interpretation of test results:
+| Failed Test                                       | Interpretation                                             |
+|---------------------------------------------------|------------------------------------------------------------|
+| TPM Auxiliary Test: VerifySpecVersion             | TPM 2.0 revisions do not match; this is not a TPM 2.0 functionality issue |
+| EKCertificate Tests: VerifyEkCertisKnownAuthority | Software TPMs do not have a known CA like vendors of hardware TPMs use for TPM 2 certificates; this is not a TPM 2.0 functionality issue |
+| Supplemental Tests: VerifyInterruptPresentAndUsed | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
+| Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identfier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
+| TPM Based Virtual Smart Card Interface: NegativeTests | Reason for failure unknown |
