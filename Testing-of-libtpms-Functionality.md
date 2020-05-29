@@ -11,8 +11,8 @@ The following matrix shows the test results using Windows HLK:
 
 | HLK version         | Win Version  |  QEMU Version | TPM Interface | swtpm Version | libtpms Version | Failed Tests |
 |---------------------|--------------|---------------|---------------|---------------|-----------------|--------------|
-| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.7.2           | 1,2,3,4,5    |
-| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.8.0(dev)      | 1,2,3,4,5    |
+| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)          | 1,2,3,4,5    |
+| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.8.0(dev) (rev. 162)      | 1,2,3,4,5    |
 
 Tested by: Marek Kedzierski
 
