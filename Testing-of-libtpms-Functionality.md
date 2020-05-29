@@ -11,16 +11,16 @@ The following matrix shows the test results using Windows HLK:
 
 | HLK version         | Win Version  |  QEMU Version | TPM Interface | swtpm Version | libtpms Version | Failed Tests |
 |---------------------|--------------|---------------|---------------|---------------|-----------------|--------------|
-| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.7.2           | TPM Auxiliary Test: VerifySpecVersion<br>EKCertificate Tests: VerifyEkCertisKnownAuthority <br>Supplemental Tests: VerifyInterruptPresentAndUsed<br>Verify Existence And Device Requirements: VerifyTpm20Exists<br>TPM Based Virtual Smart Card Interface: NegativeTests|
-| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.8.0(dev)      | TPM Auxiliary Test: VerifySpecVersion<br>EKCertificate Tests: VerifyEkCertisKnownAuthority <br>Supplemental Tests: VerifyInterruptPresentAndUsed<br>Verify Existence And Device Requirements: VerifyTpm20Exists<br>TPM Based Virtual Smart Card Interface: NegativeTests|
+| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.7.2           | 1,2,3,4,5    |
+| HLK for Win 10 1909 | Win 10; 1909 | 5.0           | TIS           | 0.4 (dev)     | 0.8.0(dev)      | 1,2,3,4,5    |
 
 Tested by: Marek Kedzierski
 
 Interpretation of test results:
-| Failed Test                                       | Interpretation                                             |
-|---------------------------------------------------|------------------------------------------------------------|
-| TPM Auxiliary Test: VerifySpecVersion             | TPM 2.0 revisions do not match the one expected by HLK; this is not a TPM 2.0 functionality issue |
-| EKCertificate Tests: VerifyEkCertisKnownAuthority | Software TPMs do not/cannot have a known CA like vendors of hardware TPMs use for TPM 2 certificates; this is not a TPM 2.0 functionality issue |
-| Supplemental Tests: VerifyInterruptPresentAndUsed | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
-| Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identifier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
-| TPM Based Virtual Smart Card Interface: NegativeTests | Reason for failure unknown |
+| # | Failed Test                                       | Interpretation                                             |
+|---|---------------------------------------------------|------------------------------------------------------------|
+| 1 | TPM Auxiliary Test: VerifySpecVersion             | TPM 2.0 revisions do not match the one expected by HLK; this is not a TPM 2.0 functionality issue |
+| 2 |EKCertificate Tests: VerifyEkCertisKnownAuthority | Software TPMs do not/cannot have a known CA like vendors of hardware TPMs use for TPM 2 certificates; this is not a TPM 2.0 functionality issue |
+| 3 | Supplemental Tests: VerifyInterruptPresentAndUsed | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
+| 4 | Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identifier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
+| 5 | TPM Based Virtual Smart Card Interface: NegativeTests | Reason for failure unknown |
