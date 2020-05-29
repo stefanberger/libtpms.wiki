@@ -19,8 +19,8 @@ Tested by: Marek Kedzierski
 Interpretation of test results:
 | Failed Test                                       | Interpretation                                             |
 |---------------------------------------------------|------------------------------------------------------------|
-| TPM Auxiliary Test: VerifySpecVersion             | TPM 2.0 revisions do not match; this is not a TPM 2.0 functionality issue |
-| EKCertificate Tests: VerifyEkCertisKnownAuthority | Software TPMs do not have a known CA like vendors of hardware TPMs use for TPM 2 certificates; this is not a TPM 2.0 functionality issue |
+| TPM Auxiliary Test: VerifySpecVersion             | TPM 2.0 revisions do not match the one expected by HLK; this is not a TPM 2.0 functionality issue |
+| EKCertificate Tests: VerifyEkCertisKnownAuthority | Software TPMs do not/cannot have a known CA like vendors of hardware TPMs use for TPM 2 certificates; this is not a TPM 2.0 functionality issue |
 | Supplemental Tests: VerifyInterruptPresentAndUsed | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
-| Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identfier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
+| Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identifier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
 | TPM Based Virtual Smart Card Interface: NegativeTests | Reason for failure unknown |
