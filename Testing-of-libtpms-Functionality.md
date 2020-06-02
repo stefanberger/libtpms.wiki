@@ -3,6 +3,7 @@
 Libtpms is regularly tested with swtpm's test suite on the following platforms:
 * Ubuntu 16.04 and 18.04 (Travis)
 * Fedora 31 and more recent
+* CentOS 6.10
 * Cygwin
 * BSDs: DragonflyBSD, OpenBSD, NetBSD, FreeBSD
 
