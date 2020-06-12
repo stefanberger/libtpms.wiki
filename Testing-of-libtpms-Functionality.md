@@ -22,6 +22,6 @@ Interpretation of test results:
 |---|---------------------------------------------------|------------------------------------------------------------|
 | 1 | TPM Auxiliary Test: VerifySpecVersion             | TPM 2.0 revisions do not match the one expected by HLK; this is not a TPM 2.0 functionality issue |
 | 2 |EKCertificate Tests: VerifyEkCertisKnownAuthority | Software TPMs do not/cannot have a known CA like vendors of hardware TPMs use for TPM 2 certificates; this is not a TPM 2.0 functionality issue |
-| 3 | Supplemental Tests: VerifyInterruptPresentAndUsed | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
+| 3 | Supplemental Tests: VerifyInterruptPresentAndUsed (not in 2004) | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
 | 4 | Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identifier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
 | 5 | TPM Based Virtual Smart Card Interface: NegativeTests (not in 2004) | Reason for failure unknown |
