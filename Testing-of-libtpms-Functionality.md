@@ -10,11 +10,11 @@ Libtpms is regularly tested with swtpm's test suite on the following platforms:
 ## Windows Hardware Lab Kit Tests
 The following matrix shows the test results using Windows HLK:
 
-| HLK version         | Win Version         |  QEMU Version | TPM Interface | swtpm Version | libtpms Version | Failed Tests |
-|---------------------|---------------------|---------------|---------------|---------------|-----------------|--------------|
-| HLK for Win 10      | Win 10 1909 or 2004 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)          | 1,2,3,4,5    |
-| HLK for Win 10      | Win 10 1909         | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.8.0(dev) (rev. 162)      | 1,2,3,4,5    |
-| HLK for Win 10      | Win 10 2004         | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)          | 1,2,4    |
+| HLK version         | Win Version |  QEMU Version | TPM Interface | swtpm Version | libtpms Version | Failed Tests |
+|---------------------|-------------|---------------|---------------|---------------|-----------------|--------------|
+| HLK for Win 10      | Win 10 1909 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)      | 1,2,3,4,5    |
+| HLK for Win 10      | Win 10 1909 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.8.0(dev) (rev. 162) | 1,2,3,4,5    |
+| HLK for Win 10      | Win 10 2004 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)      | 1,2,4    |
 
 Tested by: Marek Kedzierski
 
