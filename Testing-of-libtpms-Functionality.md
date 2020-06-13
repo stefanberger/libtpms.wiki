@@ -14,6 +14,7 @@ The following matrix shows the test results using Windows HLK:
 |---------------------|---------------------|---------------|---------------|---------------|-----------------|--------------|
 | HLK for Win 10      | Win 10 1909 or 2004 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)          | 1,2,3,4,5    |
 | HLK for Win 10      | Win 10 1909         | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.8.0(dev) (rev. 162)      | 1,2,3,4,5    |
+| HLK for Win 10      | Win 10 2004         | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)          | 1,2,4    |
 
 Tested by: Marek Kedzierski
 
