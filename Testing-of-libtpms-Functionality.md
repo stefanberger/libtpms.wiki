@@ -14,7 +14,7 @@ The following matrix shows the test results using Windows HLK:
 |---------------------|-------------|---------------|---------------|---------------|-----------------|--------------|
 | HLK for Win 10      | Win 10 1909 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)      | 1,2,3,4,5    |
 | HLK for Win 10      | Win 10 1909 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.8.0(dev) (rev. 162) | 1,2,3,4,5    |
-| HLK for Win 10      | Win 10 2004 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)      | 1,2,4    |
+| HLK for Win 10      | Win 10 2004 | 4.2/5.0       | TIS           | 0.4 (dev)     | 0.7.2 (rev. 150)      | 1,2,4,6,7 |
 
 Tested by: Marek Kedzierski
 
@@ -26,3 +26,5 @@ Interpretation of test results:
 | 3 | Supplemental Tests: VerifyInterruptPresentAndUsed (not in 2004) | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
 | 4 | Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identifier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
 | 5 | TPM Based Virtual Smart Card Interface: NegativeTests (not in 2004) | Reason for failure unknown |
+| 6 | Platform Crypto Provider Key Storage ...: ECDSASignValidate (new in 2004) | Reason for failure unknown |
+| 7 | Platform Crypto Provider Key Storage ...: ECDHSecretAgreementTest (new in 2004) | Reason for failure unknown |
