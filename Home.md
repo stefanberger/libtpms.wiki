@@ -11,6 +11,10 @@ One of the challenges of the TPM 2 support is the support of the state file and 
 you should not use libtpms's TPM 2 support and have it create the NVChip file from the original TPM 2 code. The NVChip
 file's format may change and compatibility of that state file will not be looked at at all (see the TPMLIB_RegisterCallbacks man page).
 
+## Mailing lists
+
+For announcements of libtpms releases and security issues, please subscribe to the libtpms-announce mailing list [here](https://groups.google.com/g/libtpms-announce).
+
 ## Contributing
 
 Bug fixes are always welcome but talk to me before trying to contribute something major. This library is limited in scope in so far as it will only provide TPM 1.2 and TPM 2.0 functionality and therefore will primarily follow the developments of the TPM 2.0 code these days.
