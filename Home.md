@@ -84,7 +84,7 @@ Every patch must have a `Signed-off-by`.
 # Compile and install on OpenSUSE (Tumbleweed)
 
     sudo zypper install -y automake autoconf libtool gcc gcc-c++ make openssl-devel pkg-config
-    ./autogen.sh --prefix=/usr --libdir=/usr/lib64 --with-openssl --with-tpm2
+    ./autogen.sh --prefix=/usr --libdir=/lib64 --with-openssl --with-tpm2
     make -j4
     make check
     sudo make install
