@@ -81,11 +81,11 @@ Every patch must have a `Signed-off-by`.
     cd ..
     sudo dpkg -i libtpms0_0*_amd64.deb libtpms-dev_0*_amd64.deb
 
-# Compile and install on OpenSUSE (Tumbleweed)
+# Compile and install on openSUSE (Tumbleweed)
 
     sudo zypper install -y automake autoconf libtool gcc gcc-c++ make openssl-devel pkg-config
     ./autogen.sh --prefix=/usr --libdir=/usr/lib64 --with-openssl --with-tpm2
     make -j4
-    make check
+    make -j4 check
     sudo make install
    
