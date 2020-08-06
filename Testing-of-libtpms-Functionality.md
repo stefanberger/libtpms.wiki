@@ -24,8 +24,14 @@ Interpretation of test results:
 |---|---------------------------------------------------|------------------------------------------------------------|
 | 1 | TPM Auxiliary Test: VerifySpecVersion             | TPM 2.0 revisions do not match the one expected by HLK; this is not a TPM 2.0 functionality issue |
 | 2 |EKCertificate Tests: VerifyEkCertisKnownAuthority | Software TPMs do not/cannot have a known CA like vendors of hardware TPMs use for TPM 2 certificates; this is not a TPM 2.0 functionality issue |
-| 3 | Supplemental Tests: VerifyInterruptPresentAndUsed (not in 2004) | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue |
+| 3 | Supplemental Tests: VerifyInterruptPresentAndUsed (not in 2004) | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue; see footnote 1 below |
 | 4 | Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identifier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
 | 5 | TPM Based Virtual Smart Card Interface: NegativeTests (not in 2004) | Reason for failure unknown |
 | 6 | Platform Crypto Provider Key Storage ...: ECDSASignValidate (new in 2004) | Reason for failure unknown |
 | 7 | Platform Crypto Provider Key Storage ...: ECDHSecretAgreementTest (new in 2004) | Reason for failure unknown |
+
+
+***
+Footnotes:
+
+1. When QEMU's interrupt support is enabled (with a few patches) the Linux TIS driver works on IRQ 5 (level triggered) but does not work on IRQ 13. Windows seems to require an edge-triggered interrupt and only accepts IRQ 13. So, if we enable IRQs for the TIS, we can either only make it work for Linux or Windows but not both. Since the other kernel does not fall back to polling, we cannot make it work for both, thus keeping polling for the TIS is the only way to make it work for both.
