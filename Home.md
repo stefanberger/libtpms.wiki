@@ -88,4 +88,11 @@ Every patch must have a `Signed-off-by`.
     make -j4
     make -j4 check
     sudo make install
-   
+
+# Compile and install on Alpine
+
+    sudo apk add openssl-dev automake autoconf build-base libtool make
+    ./autogen.sh --prefix=/usr --libdir=/usr/lib --with-tpm2 --with-openssl
+    make -j4
+    make -j4 check
+    sudo make install
