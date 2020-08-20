@@ -2,10 +2,10 @@
 
 Libtpms is regularly tested with swtpm's test suite on the following platforms:
 * Ubuntu 16.04 and 18.04 (Travis)
-* Fedora 31 and more recent
 * CentOS 6.10
 * Cygwin
 * BSDs: DragonflyBSD, OpenBSD, NetBSD, FreeBSD
+* testing in latest containers: Alpine, Centos, Debian, Fedora (x86_64, ppc64le, s390x), OpenSuSE, Ubuntu
 
 ## Windows Hardware Lab Kit Tests
 The following matrix shows the test results using Windows HLK:
