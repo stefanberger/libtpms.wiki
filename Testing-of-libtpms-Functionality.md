@@ -27,8 +27,6 @@ Interpretation of test results:
 | 3 | Supplemental Tests: VerifyInterruptPresentAndUsed (not in 2004) | Neither TIS nor CRB in QEMU use interrupts but polling instead; this is not a TPM 2.0 functionality issue; see footnote 1 below |
 | 4 | Verify Existence And Device Requirements: VerifyTpm20Exists | libtpms identifier is not known to HLK test suite; this is not a TPM 2.0 functionality issue |
 | 5 | TPM Based Virtual Smart Card Interface: NegativeTests (not in 2004) | Reason for failure unknown |
-| 6 | Platform Crypto Provider Key Storage ...: ECDSASignValidate (new in 2004) | Reason for failure is ECC_NIST_P521 being enabled ([patch](https://bugzilla.redhat.com/show_bug.cgi?id=1858821#c5)); Test marked as 'SUCCEEDED' with error code 0x0; test function receives [this internal error](https://windows-hexerror.linestarve.com/0x80290407) |
-| 7 | Platform Crypto Provider Key Storage ...: ECDHSecretAgreementTest (new in 2004) | Reason for failure is ECC_NIST_P521 being enabled ([patch](https://bugzilla.redhat.com/show_bug.cgi?id=1858821#c5)); Test marked as 'SUCCEEDED' with error code 0x0; test function receives [this internal error](https://windows-hexerror.linestarve.com/0x80290407) |
 
 
 ***
