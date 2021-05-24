@@ -63,7 +63,7 @@ Every patch must have a `Signed-off-by`.
 
 # Build a package on Ubuntu
 
-    sudo apt-get -y install automake autoconf libtool gcc build-essential libssl-dev dh-exec pkg-config
+    sudo apt-get -y install automake autoconf libtool gcc build-essential libssl-dev dh-exec pkg-config dh-autoreconf
     ./autogen.sh --with-openssl
     make dist
     dpkg-buildpackage -us -uc -j4
