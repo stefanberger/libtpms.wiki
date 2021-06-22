@@ -23,6 +23,10 @@ If you found a bug and you don't want to open an issue on github, please drop me
 
 Every patch must have a `Signed-off-by`.
 
+## Vulnerability Reports
+
+If you have found a vulnerability in libtpms, you may send me an email to stefanb at linux.ibm.com. We can then negotiate PGP encryption keys and the further steps on how to fix and go about reporting the vulnerability. 
+
 # Compile and install on Linux
 
     # Install dependencies
