@@ -1,5 +1,17 @@
 The following are notes on the OpenSSL 3 port extracted from [issue #215](https://github.com/stefanberger/libtpms/issues/215)
 
+Libtpms port to OpenSSL 3 follows suggestions 1) and 2) of the [OpenSSL Wiki](https://wiki.openssl.org/index.php/OpenSSL_3.0#Upgrading_to_OpenSSL_3.0_from_OpenSSL_1.1.1) and where possible 3):
+
+
+> Upgrading to OpenSSL 3.0 from OpenSSL 1.1.1 should be relatively straight forward in most cases. The most likely area where you will encounter problems  is if you have used low level APIs in your code (as discussed above). In that case you are likely to start seeing deprecation warnings when compiling your application. If this happens you have 3 options:
+>
+> 1) Ignore the warnings. They are just warnings. The deprecated functions are still present and you may still use them. However be aware that they may be  removed from a future version of OpenSSL.
+>
+> 2) Suppress the warnings. Refer to your compiler documentation on how to do this.
+>
+> 3) Remove your usage of the low level APIs. In this case you will need to rewrite your code to use the high level APIs instead. 
+
+
 ## SHAxyz_Init(), SHAxyz_Update(), SHAxyz_Final() 
 
 See discussion [here](https://github.com/stefanberger/libtpms/issues/215#issuecomment-842757244)
