@@ -35,9 +35,5 @@ See discussion [here]()
 The function `EC_KEY_set_group(eckey, G)` is deprecated but it is not obvious what the replacement is, if there is any.
 
 
-## DES_random_key()
-
-The function `DES_random_key()` is deprecated but it is not obvious what the replacement is, if there is any.
-
 
 
