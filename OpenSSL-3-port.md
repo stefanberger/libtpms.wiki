@@ -34,6 +34,8 @@ See discussion [here]()
 
 The function `EC_KEY_set_group(eckey, G)` is deprecated but it is not obvious what the replacement is, if there is any.
 
+## Symmetric key functions like `AES_set_encryption_key`, `AES_encrypt`, etc
 
+Symmetric key functions for AES, TDES, Camellia, and SM4 can be replaced by EVP functions at the expense of performance. The EVP functions are much more complicated internally than the ones currently being used and it makes only sense to replace them if the existing functions were to be removed from OpenSSL's public API.  
 
 
