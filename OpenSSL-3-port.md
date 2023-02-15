@@ -28,11 +28,9 @@ They are renamed to this here in TPM 2:
 #define tpmHashStateSM3_256_t     SM3_CTX
 ```
 
-## EC_KEY_set_group(eckey, G)
+## EC_POINTs_mul()
 
-See discussion [here]()
-
-The function `EC_KEY_set_group(eckey, G)` is deprecated but it is not obvious what the replacement is, if there is any.
+The function `EC_POINTs_mul` is deprecated but it is not obvious what the replacement is...
 
 ## Symmetric key functions like AES_set_encryption_key, AES_encrypt, etc.
 
