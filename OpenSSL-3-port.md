@@ -28,6 +28,10 @@ They are renamed to this here in TPM 2:
 #define tpmHashStateSM3_256_t     SM3_CTX
 ```
 
+## EC_KEY_set_group()
+
+When using the OpenSSL 3 API on Fedora, using a curve that is unknown to OpenSSL will fail since OpenSSL has been patched to not accept unknown curves (different behavior than upstream OpenSSL). See the issue described [here](https://github.com/openssl/openssl/issues/20313#issuecomment-1434663610).
+
 ## EC_POINTs_mul()
 
 The function `EC_POINTs_mul` is deprecated but it is not obvious what the replacement is...
