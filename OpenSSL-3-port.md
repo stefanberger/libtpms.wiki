@@ -32,10 +32,6 @@ They are renamed to this here in TPM 2:
 
 When using the OpenSSL 3 API on Fedora, using a curve that is unknown to OpenSSL will fail since OpenSSL has been patched to not accept unknown curves (different behavior than upstream OpenSSL). See the issue described [here](https://github.com/openssl/openssl/issues/20313#issuecomment-1434663610).
 
-## EC_POINTs_mul()
-
-The function `EC_POINTs_mul` is deprecated but it is not obvious what the replacement is...
-
 ## Symmetric key functions like AES_set_encryption_key, AES_encrypt, etc.
 
 Symmetric key functions for AES, TDES, Camellia, and SM4 can be replaced by EVP functions at the expense of performance. The EVP functions are much more complicated internally than the ones currently being used and it makes only sense to replace them if the deprecated functions were to be removed from OpenSSL's public API. See [PR #349](https://github.com/stefanberger/libtpms/pull/349).
