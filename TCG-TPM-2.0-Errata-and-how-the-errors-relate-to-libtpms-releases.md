@@ -1,5 +1,26 @@
 This page gives insight into TCG's TPM 2.0 errata and the bugs relate to the libtpms code
 
+### Document: [ERRATA; Errata Version 1.4, January 9, 2023; Errata for TCG Trusted Platform
+Module Library;  Family "2.0", Level 00, Revision 1.59, Nov 8, 2019](https://trustedcomputinggroup.org/wp-content/uploads/TPM-2.0-Library-Spec-v1.59-Errata-v1.4_pub.pdf)
+
+* 2.1 TPM_SPEC Date Constants
+  * branch stable-0.9 has correct TPM_SPEC_FAMILY and TPM_SPEC_LEVEL but its own values for the other constants
+* 2.2 Non-orderly Shutdown - failedTries
+  * [TBD]
+* 2.3 ACT preserveSignaled
+  * ACT not enabled in libtpms
+* 2.4 RSAES_Decode - padding
+  * Does not apply since using OpenSSL functions
+* 2.5 TPM_EO - two's complement
+  * branch master (v0.10-dev) contains fix; backwards compatibility issue expected
+* 2.6.1 CryptParameterEncryption/Decryption
+  * branches stable-0.9, stable-0.8, and stable-0.7 contain the fixes
+* 2.6.2 TPM2_PolicyAuthorize
+  * branch master (v0.10-dev) contains fix
+* 2.6.3 CryptGenerateKeyDes
+  * Does not apply since using OpenSSL functions
+
+
 ### Document: [ERRATA; Errata Version 1.9, August 23, 2019; For TCG Trusted Platform Module Library; Family "2.0", Level 00, Revision 1.38, Sept 29, 2016](https://trustedcomputinggroup.org/wp-content/uploads/TPM2.0-Library-Spec-v1.38-Errata_v1.9_published.pdf)
 
 * 2.1.4 Incorrect KDF Seed
