@@ -1,7 +1,6 @@
 This page gives insight into TCG's TPM 2.0 errata and the bugs relate to the libtpms code
 
-### Document: [ERRATA; Errata Version 1.4, January 9, 2023; Errata for TCG Trusted Platform
-Module Library;  Family "2.0", Level 00, Revision 1.59, Nov 8, 2019](https://trustedcomputinggroup.org/wp-content/uploads/TPM-2.0-Library-Spec-v1.59-Errata-v1.4_pub.pdf)
+### Document: [ERRATA; Errata Version 1.4, January 9, 2023; For TCG Trusted Platform Module Library;  Family "2.0", Level 00, Revision 1.59, Nov 8, 2019](https://trustedcomputinggroup.org/wp-content/uploads/TPM-2.0-Library-Spec-v1.59-Errata-v1.4_pub.pdf)
 
 * 2.1 TPM_SPEC Date Constants
   * branch stable-0.9 has correct TPM_SPEC_FAMILY and TPM_SPEC_LEVEL but its own values for the other constants
