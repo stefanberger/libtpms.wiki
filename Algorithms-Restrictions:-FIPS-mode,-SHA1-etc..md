@@ -5,6 +5,7 @@
 | RSA 1024 keygen           | does not work | works                | openssl genrsa -out rsa1024.pem 1024
 | RSA 2048 keygen           | works         | works                | openssl genrsa -out rsa2048.pem 2048
 | RSA 1024 + SHA1 signing   | no key        | does not work        | echo \| openssl dgst -sha1 -sign rsa1024.pem -out sha1.sign
+| RSA 1024 + SHA1 verify    | does not work |                      | echo \| openssl dgst -sha1 -verify rsa1024.pem -signature sha1.sign
 | RSA 2048 + SHA1 signing   | does not work | does not work        | echo \| openssl dgst -sha1 -sign rsa2048.pem -out sha1.sign
 | RSA 1024 + SHA256 signing | no key/does not work | works                | echo \| openssl dgst -sha256 -sign rsa1024.pem -out sha256.sign
 | RSA 1024 + SHA256 verify  | no key        | works                | echo \| openssl dgst -sha256 -verify rsa1024.pem -signature sha256.sign
@@ -16,8 +17,9 @@
 | RSA 1024 keygen           | does not work | works                | openssl genrsa -out rsa1024.pem 1024
 | RSA 2048 keygen           | works         | works                | openssl genrsa -out rsa2048.pem 2048
 | RSA 1024 + SHA1 signing   | no key        | works                | echo \| OPENSSL_ENABLE_SHA1_SIGNATURES=1 openssl dgst -sha1 -sign rsa1024.pem -out sha1.sign
+| RSA 1024 + SHA1 verify    | does not work |                      | echo \| OPENSSL_ENABLE_SHA1_SIGNATURES=1 openssl dgst -sha1 -verify rsa1024.pem -signature sha1.sign
 | RSA 2048 + SHA1 signing   | does not work | works                | echo \| OPENSSL_ENABLE_SHA1_SIGNATURES=1 openssl dgst -sha1 -sign rsa2048.pem -out sha1.sign
-| RSA 2048 + SHA1 signing   | no key/does not work | works                | echo \| OPENSSL_ENABLE_SHA1_SIGNATURES=1 openssl dgst -sha1 -sign rsa2048.pem -out sha1.sign
+| RSA 2048 + SHA1 verify    | does not work |                      | echo \| OPENSSL_ENABLE_SHA1_SIGNATURES=1 openssl dgst -sha1 -verify rsa2048.pem -signature sha1.sign
 
 
 ### Normal mode
