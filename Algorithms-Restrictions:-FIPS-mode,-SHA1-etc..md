@@ -1,3 +1,5 @@
+The following are tests for checking what restrictions OpenSSL has on RSA signing and verification in FIPS mode and how the environment variable OPENSSL_ENABLE_SHA1_SIGNATURES can be used to circumvent these restrictions. The restrictions on signing with EC keys seem to be the same.
+
 ### FIPS mode
 
 |                           | RHEL 9.4      | CentOS 9 (8/27/2024) | Command
