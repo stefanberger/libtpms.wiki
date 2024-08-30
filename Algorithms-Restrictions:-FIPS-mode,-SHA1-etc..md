@@ -12,7 +12,7 @@
 
 ### FIPS mode +  OPENSSL_ENABLE_SHA1_SIGNATURES=1
 
-|                           | RHEL 9.5      | CentOS 9 (8/27/2024) | Command
+|                           | RHEL 9.4      | CentOS 9 (8/27/2024) | Command
 |---------------------------|---------------|----------------------|---------------------------------------
 | RSA 1024 keygen           | does not work | works                | openssl genrsa -out rsa1024.pem 1024
 | RSA 2048 keygen           | works         | works                | openssl genrsa -out rsa2048.pem 2048
@@ -24,7 +24,7 @@
 
 ### Normal mode
 
-|                           | RHEL 9.5      | CentOS 9 (8/27/2024) | Command
+|                           | RHEL 9.4      | CentOS 9 (8/27/2024) | Command
 |---------------------------|---------------|----------------------|---------------------------------------
 | RSA 1024 keygen           | works         | works                | openssl genrsa -out rsa1024.pem 1024
 | RSA 2048 keygen           | works         | works                | openssl genrsa -out rsa2048.pem 2048
@@ -35,7 +35,7 @@
 
 ### Normal mode + OPENSSL_ENABLE_SHA1_SIGNATURES=1
 
-|                           | RHEL 9.5      | CentOS 9 (8/27/2024) | Command
+|                           | RHEL 9.4      | CentOS 9 (8/27/2024) | Command
 |---------------------------|---------------|----------------------|---------------------------------------
 | RSA 1024 keygen           | works         | works                | openssl genrsa -out rsa1024.pem 1024
 | RSA 2048 keygen           | works         | works                | openssl genrsa -out rsa2048.pem 2048
