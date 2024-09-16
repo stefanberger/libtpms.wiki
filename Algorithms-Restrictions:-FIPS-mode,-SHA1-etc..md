@@ -27,7 +27,7 @@ The following are tests for checking what restrictions OpenSSL has on RSA signin
 ### Normal mode
 
 |                           | RHEL 9.4      | CentOS 9 (8/27/2024) | Fedora 40 | Command
-|---------------------------|---------------|----------------------|-----------|---------------------------
+|---------------------------|---------------|----------------------|-----------|----------------------------
 | RSA 1024 keygen           | works         | works                | works     | openssl genrsa -out rsa1024.pem 1024
 | RSA 2048 keygen           | works         | works                | works     | openssl genrsa -out rsa2048.pem 2048
 | RSA 1024 + SHA1 signing   | does not work | does not work        | works     | echo \| openssl dgst -sha1 -sign rsa1024.pem -out sha1.sign
