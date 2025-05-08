@@ -30,7 +30,7 @@ Interpretation of test results:
 
 
 ### Beware of EK key sizes
-HLK Studio 10.0.19041.1: The Core Provisioning test will not work if the EK key is an RSA-3072 key. It must be an RSA-2048 key!
+HLK Studio 10.0.19041.1: The Core Provisioning test will not work if the EK key is an RSA-3072 key (likely 3 test failures: VerifyAndTakeOwnership, ChangeDASettingToLegacyMode, ClearThatSucceedsOnDesktop) . It must be an RSA-2048 key!
 
 
 ***
