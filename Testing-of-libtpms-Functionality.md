@@ -29,6 +29,7 @@ Interpretation of test results:
 | 5 | TPM Based Virtual Smart Card Interface: NegativeTests (not in 2004) | Reason for failure unknown |
 
 
+### Beware of EK key sizes
 HLK Studio 10.0.19041.1: The Core Provisioning test will not work if the EK key is an RSA-3072 key. It must be an RSA-2048 key!
 
 
