@@ -32,7 +32,7 @@ Interpretation of test results:
 ### Beware of EK key sizes; Run tpm.msc
 HLK Studio 10.0.19041.1: The Core Provisioning test will not work if the EK key is an RSA-3072 key (likely 3 test failures: VerifyAndTakeOwnership, ChangeDASettingToLegacyMode, ClearThatSucceedsOnDesktop) . It must be an RSA-2048 key!
 
-Also, run tpm.msc in case of errors appearing in above tests. Typically it reports that something is not quite right with the TPM 2 ownership.
+Also, run tpm.msc in case of errors appearing in above tests. Typically it reports that something is not quite right with the TPM 2 ownership or the TPM maintenance task still running.
 
 
 ***
